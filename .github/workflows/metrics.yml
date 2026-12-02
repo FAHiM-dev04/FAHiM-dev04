@@ -1,9 +1,12 @@
+
 name: GitHub Metrics
 
 on:
   schedule:
     - cron: "0 0 * * *"
+
   workflow_dispatch:
+
   push:
     branches:
       - main
@@ -21,13 +24,17 @@ jobs:
         with:
           token: ${{ secrets.METRICS_TOKEN }}
           user: FAHiM-dev04
+          filename: metrics.svg
+
           template: classic
           base: header, activity, community, repositories, metadata
           config_timezone: Asia/Dhaka
 
+          # Programming Languages
           plugin_languages: yes
           plugin_languages_limit: 8
           plugin_languages_details: percentage
 
+          # GitHub Achievements
           plugin_achievements: yes
           plugin_achievements_display: detailed
