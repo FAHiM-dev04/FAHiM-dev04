@@ -27,14 +27,12 @@ jobs:
           filename: metrics.svg
 
           template: classic
-          base: header, activity, community, repositories, metadata
+          base: header, repositories
           config_timezone: Asia/Dhaka
 
-          # Programming Languages
           plugin_languages: yes
-          plugin_languages_limit: 8
+          plugin_languages_limit: 5
           plugin_languages_details: percentage
+          plugin_languages_sections: most-used
 
-          # GitHub Achievements
-          plugin_achievements: yes
-          plugin_achievements_display: detailed
+          plugin_achievements: no
