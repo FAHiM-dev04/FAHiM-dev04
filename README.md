@@ -1,8 +1,8 @@
  <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1d4ed8,100:06b6d4&height=200&section=header&text=FAHiM-dev04&fontSize=65&fontColor=ffffff&fontAlignY=38&desc=Developer%20%7C%20Problem%20Solver%20%7C%20Tech%20Enthusiast&descAlignY=60&descSize=16" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1d4ed8,100:06b6d4&height=150&section=header&text=FAHiM-dev04&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Developer%20%7C%20Problem%20Solver%20%7C%20Tech%20Enthusiast&descAlignY=60&descSize=13" width="100%" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Hello%2C+I'm+Fahim+Shahriar+%F0%9F%91%8B;Full+Stack+Developer;ASP.NET+Core+%7C+C%23+%7C+React;Exploring+AI+%26+Embedded+Systems;Building+Things+That+Matter" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=16&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Hello%2C+I'm+Fahim+Shahriar+%F0%9F%91%8B;Full+Stack+Developer;ASP.NET+Core+%7C+C%23+%7C+React;Exploring+AI+%26+Embedded+Systems;Building+Things+That+Matter" alt="Typing SVG" />
 
 <br/>
 
@@ -17,7 +17,7 @@
 
 ---
 
-## 👨‍💻 About Me
+<h3>👨‍💻 About Me</h3>
 
 Hey! I'm **Fahim Shahriar**, a developer from **Chattogram, Bangladesh 🇧🇩**.
 
@@ -34,23 +34,23 @@ I'm passionate about software development, technology, and solving real-world pr
 
 ---
 
-## 🧰 Tech Stack
+<h3>🧰 Tech Stack</h3>
 
 <div align="center">
 
-### Languages
+**Languages**
 
 <img src="https://skillicons.dev/icons?i=cs,cpp,c,python,java,js" alt="Programming Languages"/>
 
-### Web Development
+**Web Development**
 
 <img src="https://skillicons.dev/icons?i=dotnet,react,html,css,bootstrap" alt="Web Development"/>
 
-### Database & Backend
+**Database & Backend**
 
 <img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite" alt="Database Technologies"/>
 
-### Tools & Embedded Systems
+**Tools & Embedded Systems**
 
 <img src="https://skillicons.dev/icons?i=git,github,visualstudio,vscode,arduino,linux" alt="Development Tools"/>
 
@@ -58,15 +58,15 @@ I'm passionate about software development, technology, and solving real-world pr
 
 ---
 
-## 🚀 Featured Projects
+<h3>🚀 Featured Projects</h3>
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-<h3>🔧 NEXFIX</h3>
+**🔧 NEXFIX**
 
-**Repair Shop Management System**
+*Repair Shop Management System*
 
 A multi-company repair management platform designed for computer, laptop, and mobile repair businesses.
 
@@ -80,9 +80,9 @@ A multi-company repair management platform designed for computer, laptop, and mo
 </td>
 <td width="50%" valign="top">
 
-<h3>🛒 Skytech</h3>
+**🛒 Skytech**
 
-**E-commerce Application**
+*E-commerce Application*
 
 A modern e-commerce project focused on building an intuitive shopping experience.
 
@@ -93,13 +93,12 @@ A modern e-commerce project focused on building an intuitive shopping experience
 
 </td>
 </tr>
-
 <tr>
 <td width="50%" valign="top">
 
-<h3>⚡ ESP32 MiniOS</h3>
+**⚡ ESP32 MiniOS**
 
-**Embedded Systems Project**
+*Embedded Systems Project*
 
 An ESP32-based operating system starter project exploring low-level software and hardware interaction.
 
@@ -111,9 +110,9 @@ An ESP32-based operating system starter project exploring low-level software and
 </td>
 <td width="50%" valign="top">
 
-<h3>🔖 Bookmark</h3>
+**🔖 Bookmark**
 
-**Bookmark Management Backend**
+*Bookmark Management Backend*
 
 A backend project focused on bookmark management and application logic.
 
@@ -127,40 +126,22 @@ A backend project focused on bookmark management and application logic.
 
 ---
 
-## 📊 GitHub Metrics
+<h3>📊 GitHub Metrics</h3>
 
 <div align="center">
 
-<img src="./metrics.svg" width="100%" alt="GitHub Metrics"/>
+<img src="./metrics.svg" width="85%" alt="GitHub Metrics"/>
 
 </div>
 
 ---
 
-## 🤝 Connect With Me
+<h3>🤝 Connect With Me</h3>
 
 <div align="center">
 
-<a href="https://www.facebook.com/fahim.ratul.77">
-<img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook"/>
-</a>
-<a href="https://www.instagram.com/_._fahim_/">
-<img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
-</a>
-<a href="https://www.youtube.com/@gamingX44499">
-<img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"/>
-</a>
-<a href="https://www.linkedin.com/in/md-fahim-shahriar-87988b281/">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-</a>
-<a href="https://github.com/FAHiM-dev04">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-</a>
-
-<br/><br/>
-
-**Thanks for visiting! Let's connect and build something amazing. 🚀**
-
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1d4ed8,100:06b6d4&height=110&section=footer" width="100%"
+<a href="https://www.facebook.com/fahim.ratul.77"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook"/></a>
+<a href="https://www.instagram.com/_._fahim_/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
+<a href="https://www.youtube.com/@gamingX44499"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"/></a>
+<a href="https://www.linkedin.com/in/md-fahim-shahriar-87988b281/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="https://github.com/FAHiM-dev04"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></
