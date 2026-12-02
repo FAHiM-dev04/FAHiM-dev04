@@ -1,4 +1,4 @@
- <div align="center">
+<div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1d4ed8,100:06b6d4&height=150&section=header&text=FAHiM-dev04&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Developer%20%7C%20Problem%20Solver%20%7C%20Tech%20Enthusiast&descAlignY=60&descSize=13" width="100%" />
 
@@ -126,11 +126,11 @@ A backend project focused on bookmark management and application logic.
 
 ---
 
-<h3>📊 GitHub Metrics</h3>
+<h3>📊 GitHub Statistics</h3>
 
 <div align="center">
 
-<img src="./metrics.svg" width="85%" alt="GitHub Metrics"/>
+<img src="./metrics.svg" width="65%" alt="GitHub Statistics"/>
 
 </div>
 
@@ -144,4 +144,12 @@ A backend project focused on bookmark management and application logic.
 <a href="https://www.instagram.com/_._fahim_/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
 <a href="https://www.youtube.com/@gamingX44499"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"/></a>
 <a href="https://www.linkedin.com/in/md-fahim-shahriar-87988b281/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="https://github.com/FAHiM-dev04"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></
+<a href="https://github.com/FAHiM-dev04"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+
+<br/><br/>
+
+**Thanks for visiting! Let's connect and build something amazing. 🚀**
+
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1d4ed8,100:06b6d4&height=80&section=footer" width="100%" />
