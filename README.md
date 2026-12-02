@@ -19,7 +19,7 @@
 
 <h3>👨‍💻 About Me</h3>
 
-Hey! I'm **Fahim Shahriar**, a developer from **Chattogram, Bangladesh 🇧🇩**.
+Hey! I'm **Md Fahim Shahriar**, a developer from **Chattogram, Bangladesh 🇧🇩**.
 
 I'm passionate about software development, technology, and solving real-world problems through code.
 
