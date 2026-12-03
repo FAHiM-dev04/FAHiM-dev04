@@ -1,19 +1,19 @@
 <div align="center">
 
-<!-- Modern Animated Header -->
-<img src="https://capsule-render.vercel.app/api?type=soft&color=0:0f172a,50:1e3a8a,100:0891b2&height=160&section=header&text=Md%20Fahim%20Shahriar&fontSize=40&fontColor=f8fafc&fontAlignY=42&desc=Full-Stack%20Software%20Engineer%20%E2%80%A2%20.NET%20%26%20React%20%E2%80%A2%20Embedded%20Systems&descAlignY=66&descSize=14&animation=fadeIn" width="100%" />
+<!-- Modern Soft Header -->
+<img src="https://capsule-render.vercel.app/api?type=soft&color=0:0f172a,50:1e3a8a,100:0891b2&height=160&section=header&text=Md%20Fahim%20Shahriar&fontSize=40&fontColor=f8fafc&fontAlignY=42&desc=Full-Stack%20Software%20Engineer%20%7C%20.NET%20%26%20React%20%7C%20Embedded%20Systems&descAlignY=66&descSize=14" width="100%" />
 
 <br/>
 
-<!-- Crisp Monospace Typing Subtitle -->
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&duration=2800&pause=1000&color=38BDF8&center=true&vCenter=true&width=680&lines=Hey%2C+I'm+Fahim+Shahriar+%F0%9F%91%8B+%E2%80%94+Welcome+to+my+GitHub;Architecting+Full-Stack+Web+Apps+with+ASP.NET+Core+%26+React;Designing+Scalable+PostgreSQL+Schemas+%26+RBAC+Systems;Building+Bare-Metal+Firmware+on+ESP32+%26+ESP-IDF;Exploring+Applied+AI+%26+Machine+Learning" alt="Typing SVG" />
+<!-- Typing Subtitle -->
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=16&duration=2800&pause=1000&color=38BDF8&center=true&vCenter=true&width=680&lines=Hey%2C+I'm+Fahim+Shahriar+%F0%9F%91%8B+%E2%80%94+Welcome+to+my+GitHub;Architecting+Full-Stack+Web+Apps+with+ASP.NET+Core+%26+React;Designing+Scalable+PostgreSQL+Schemas+%26+RBAC+Systems;Building+Bare-Metal+Firmware+on+ESP32+%26+ESP-IDF;Exploring+Applied+AI+%26+Machine+Learning" alt="Typing SVG" />
 
 <br/>
 
-<!-- Sleek Unified Status & Social Bar -->
+<!-- Status & Profile Badges -->
 <p>
   <a href="https://www.linkedin.com/in/md-fahim-shahriar-87988b281/">
-    <img src="https://img.shields.io/badge/Open_to_Work-Software_Engineering-10b981?style=for-the-badge&logo=target&logoColor=white" alt="Open to Work"/>
+    <img src="https://img.shields.io/badge/Open_to_Work-Software_Engineering-10b981?style=for-the-badge&logo=linkedin&logoColor=white" alt="Open to Work"/>
   </a>
   <a href="https://github.com/FAHiM-dev04">
     <img src="https://komarev.com/ghpvc/?username=FAHiM-dev04&style=for-the-badge&color=1e3a8a&labelColor=0f172a&label=VIEWS" alt="Profile Views"/>
@@ -61,42 +61,26 @@ I'm **Md Fahim Shahriar** (`@FAHiM-dev04`), a Software Engineer based in **Chatt
 <table>
 <tr>
 <td width="25%" align="center"><b>Languages</b></td>
-<td width="75%">
-  <img src="https://img.shields.io/badge/C%23-0f172a?style=for-the-badge&logo=csharp&logoColor=38bdf8" />
-  <img src="https://img.shields.io/badge/C%2B%2B-0f172a?style=for-the-badge&logo=cplusplus&logoColor=38bdf8" />
-  <img src="https://img.shields.io/badge/C-0f172a?style=for-the-badge&logo=c&logoColor=38bdf8" />
-  <img src="https://img.shields.io/badge/Python-0f172a?style=for-the-badge&logo=python&logoColor=38bdf8" />
-  <img src="https://img.shields.io/badge/Java-0f172a?style=for-the-badge&logo=openjdk&logoColor=38bdf8" />
-  <img src="https://img.shields.io/badge/JavaScript-0f172a?style=for-the-badge&logo=javascript&logoColor=38bdf8" />
+<td width="75%" align="center">
+  <img src="https://skillicons.dev/icons?i=cs,cpp,c,python,java,js" alt="Languages" />
 </td>
 </tr>
 <tr>
 <td align="center"><b>Web & Frameworks</b></td>
-<td>
-  <img src="https://img.shields.io/badge/.NET_Core-0f172a?style=for-the-badge&logo=dotnet&logoColor=38bdf8" />
-  <img src="https://img.shields.io/badge/React-0f172a?style=for-the-badge&logo=react&logoColor=38bdf8" />
-  <img src="https://img.shields.io/badge/HTML5-0f172a?style=for-the-badge&logo=html5&logoColor=38bdf8" />
-  <img src="https://img.shields.io/badge/CSS3-0f172a?style=for-the-badge&logo=css3&logoColor=38bdf8" />
-  <img src="https://img.shields.io/badge/Bootstrap-0f172a?style=for-the-badge&logo=bootstrap&logoColor=38bdf8" />
+<td align="center">
+  <img src="https://skillicons.dev/icons?i=dotnet,react,html,css,bootstrap" alt="Web & Frameworks" />
 </td>
 </tr>
 <tr>
 <td align="center"><b>Databases</b></td>
-<td>
-  <img src="https://img.shields.io/badge/PostgreSQL-0f172a?style=for-the-badge&logo=postgresql&logoColor=38bdf8" />
-  <img src="https://img.shields.io/badge/MySQL-0f172a?style=for-the-badge&logo=mysql&logoColor=38bdf8" />
-  <img src="https://img.shields.io/badge/SQLite-0f172a?style=for-the-badge&logo=sqlite&logoColor=38bdf8" />
+<td align="center">
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite" alt="Databases" />
 </td>
 </tr>
 <tr>
 <td align="center"><b>Embedded & Tools</b></td>
-<td>
-  <img src="https://img.shields.io/badge/ESP32_/_ESP--IDF-0f172a?style=for-the-badge&logo=espressif&logoColor=38bdf8" />
-  <img src="https://img.shields.io/badge/Arduino-0f172a?style=for-the-badge&logo=arduino&logoColor=38bdf8" />
-  <img src="https://img.shields.io/badge/Linux-0f172a?style=for-the-badge&logo=linux&logoColor=38bdf8" />
-  <img src="https://img.shields.io/badge/Git-0f172a?style=for-the-badge&logo=git&logoColor=38bdf8" />
-  <img src="https://img.shields.io/badge/GitHub-0f172a?style=for-the-badge&logo=github&logoColor=38bdf8" />
-  <img src="https://img.shields.io/badge/VS_Code-0f172a?style=for-the-badge&logo=visualstudiocode&logoColor=38bdf8" />
+<td align="center">
+  <img src="https://skillicons.dev/icons?i=git,github,visualstudio,vscode,arduino,linux" alt="Embedded & Tools" />
 </td>
 </tr>
 </table>
@@ -111,7 +95,7 @@ I'm **Md Fahim Shahriar** (`@FAHiM-dev04`), a Software Engineer based in **Chatt
 <tr>
 <td width="50%" valign="top">
 
-#### 🔧 [NEXFIX](https://github.com/FAHiM-dev04) &nbsp; ![Full-Stack](https://img.shields.io/badge/Full--Stack_ERP-1e3a8a?style=flat-square)
+#### 🔧 [NEXFIX](https://github.com/FAHiM-dev04)
 *Multi-Company Repair Shop Management Platform*
 
 End-to-end SaaS platform engineered for computer, laptop, and mobile repair businesses.
@@ -123,7 +107,7 @@ End-to-end SaaS platform engineered for computer, laptop, and mobile repair busi
 </td>
 <td width="50%" valign="top">
 
-#### 🛒 [Skytech](https://github.com/FAHiM-dev04) &nbsp; ![Frontend](https://img.shields.io/badge/E--Commerce_UI-0891b2?style=flat-square)
+#### 🛒 [Skytech](https://github.com/FAHiM-dev04)
 *Modern Digital Storefront Application*
 
 A responsive e-commerce web application focused on fast product discovery and intuitive checkout UX.
@@ -137,7 +121,7 @@ A responsive e-commerce web application focused on fast product discovery and in
 <tr>
 <td width="50%" valign="top">
 
-#### ⚡ [ESP32 MiniOS](https://github.com/FAHiM-dev04) &nbsp; ![Embedded](https://img.shields.io/badge/Firmware_/_OS-0f766e?style=flat-square)
+#### ⚡ [ESP32 MiniOS](https://github.com/FAHiM-dev04)
 *Bare-Metal Embedded Operating System Starter*
 
 Low-level firmware project exploring hardware abstraction and task scheduling on microcontrollers.
@@ -149,7 +133,7 @@ Low-level firmware project exploring hardware abstraction and task scheduling on
 </td>
 <td width="50%" valign="top">
 
-#### 🔖 [Bookmark](https://github.com/FAHiM-dev04) &nbsp; ![Backend](https://img.shields.io/badge/REST_API-3730a3?style=flat-square)
+#### 🔖 [Bookmark](https://github.com/FAHiM-dev04)
 *Structured Bookmark Management Backend*
 
 A clean backend service designed for fast URL indexing, categorization, and persistent storage.
@@ -168,11 +152,11 @@ A clean backend service designed for fast URL indexing, categorization, and pers
 
 <div align="center">
 
-<img src="./metrics.svg" width="78%" alt="GitHub Statistics"/>
+<img src="./metrics.svg" width="75%" alt="GitHub Statistics"/>
 
 <br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=FAHiM-dev04&bg_color=0f172a&color=94a3b8&line=38bdf8&point=ffffff&area=true&area_color=1e3a8a&hide_border=true" width="95%" alt="Contribution Graph" />
+<img src="https://streak-stats.demolab.com?user=FAHiM-dev04&theme=tokyonight&background=0f172a&border=1e3a8a&ring=38bdf8&fire=38bdf8&currStreakLabel=38bdf8" width="75%" alt="GitHub Streak" />
 
 </div>
 
@@ -183,19 +167,19 @@ A clean backend service designed for fast URL indexing, categorization, and pers
 <div align="center">
 
 <a href="https://www.linkedin.com/in/md-fahim-shahriar-87988b281/">
-  <img src="https://img.shields.io/badge/LinkedIn-0f172a?style=for-the-badge&logo=linkedin&logoColor=38bdf8" alt="LinkedIn"/>
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
 </a>
 <a href="https://github.com/FAHiM-dev04">
-  <img src="https://img.shields.io/badge/GitHub-0f172a?style=for-the-badge&logo=github&logoColor=38bdf8" alt="GitHub"/>
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
 </a>
 <a href="https://www.youtube.com/@gamingX44499">
-  <img src="https://img.shields.io/badge/YouTube-0f172a?style=for-the-badge&logo=youtube&logoColor=ff0000" alt="YouTube"/>
+  <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"/>
 </a>
 <a href="https://www.facebook.com/fahim.ratul.77">
-  <img src="https://img.shields.io/badge/Facebook-0f172a?style=for-the-badge&logo=facebook&logoColor=38bdf8" alt="Facebook"/>
+  <img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook"/>
 </a>
 <a href="https://www.instagram.com/_._fahim_/">
-  <img src="https://img.shields.io/badge/Instagram-0f172a?style=for-the-badge&logo=instagram&logoColor=e4405f" alt="Instagram"/>
+  <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
 </a>
 
 <br/><br/>
