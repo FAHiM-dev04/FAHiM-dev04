@@ -1,12 +1,10 @@
 <div align="center">
 
-<!-- Self-Hosted Gradient Wave Header (100% Uptime) -->
-<img src="./header.svg" width="100%" alt="Md Fahim Shahriar Header" />
+<!-- Animated Title Banner -->
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=32&duration=1&pause=100000&color=38BDF8&center=true&vCenter=true&width=700&height=55&lines=Md+Fahim+Shahriar" alt="Md Fahim Shahriar" />
 
-<br/>
-
-<!-- Typing Subtitle -->
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=16&duration=2800&pause=1000&color=38BDF8&center=true&vCenter=true&width=680&lines=Hey%2C+I'm+Fahim+Shahriar+%F0%9F%91%8B+%E2%80%94+Welcome+to+my+GitHub;Architecting+Full-Stack+Web+Apps+with+ASP.NET+Core+%26+React;Designing+Scalable+PostgreSQL+Schemas+%26+RBAC+Systems;Building+Bare-Metal+Firmware+on+ESP32+%26+ESP-IDF;Exploring+Applied+AI+%26+Machine+Learning" alt="Typing SVG" />
+<!-- Animated Role Subtitle -->
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=16&duration=2800&pause=1000&color=94A3B8&center=true&vCenter=true&width=680&lines=Full-Stack+Software+Engineer+%7C+.NET+%26+React+%7C+Embedded+Systems;Architecting+Full-Stack+Web+Apps+with+ASP.NET+Core+%26+React;Designing+Scalable+PostgreSQL+Schemas+%26+RBAC+Systems;Building+Bare-Metal+Firmware+on+ESP32+%26+ESP-IDF;Exploring+Applied+AI+%26+Machine+Learning" alt="Typing SVG" />
 
 <br/>
 
@@ -152,12 +150,12 @@ A clean backend service designed for fast URL indexing, categorization, and pers
 
 <div align="center">
 
-<!-- Reliable Dark-Theme Contribution Streak Card -->
+<!-- Dark-Theme Contribution Streak Card -->
 <p>
   <img width="75%" src="https://streak-stats.demolab.com?user=FAHiM-dev04&theme=tokyonight&background=0f172a&border=1e3a8a&ring=38bdf8&fire=38bdf8&currStreakLabel=38bdf8&sideLabels=e2e8f0&dates=94a3b8" alt="GitHub Streak" />
 </p>
 
-<!-- Reliable Live GitHub Summary Badges -->
+<!-- Live GitHub Summary Badges -->
 <p>
   <img src="https://img.shields.io/github/stars/FAHiM-dev04?affiliations=OWNER%2CCOLLABORATOR&style=for-the-badge&color=1e3a8a&labelColor=0f172a&logo=github&logoColor=38bdf8&label=TOTAL+STARS" alt="Total Stars" />
   <img src="https://img.shields.io/badge/REPOSITORIES-10+-0891b2?style=for-the-badge&labelColor=0f172a&logo=git&logoColor=38bdf8" alt="Repositories" />
@@ -190,9 +188,6 @@ A clean backend service designed for fast URL indexing, categorization, and pers
 
 <br/><br/>
 
-**Thanks for stopping by! Let's connect and build something impactful. 🚀**
+<sub><b>Md Fahim Shahriar</b> • Chattogram, Bangladesh 🇧🇩 • Thanks for stopping by! 🚀</sub>
 
 </div>
-
-<!-- Self-Hosted Gradient Wave Footer (100% Uptime) -->
-<img src="./footer.svg" width="100%" alt="Footer Wave" />
