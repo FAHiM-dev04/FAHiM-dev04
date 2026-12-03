@@ -152,11 +152,28 @@ A clean backend service designed for fast URL indexing, categorization, and pers
 
 <div align="center">
 
-<img src="./metrics.svg" width="75%" alt="GitHub Statistics"/>
+<!-- Row 1: Core GitHub Stats & Most Used Languages -->
+<p>
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=FAHiM-dev04&show_icons=true&hide_border=false&bg_color=0f172a&border_color=1e3a8a&title_color=38bdf8&icon_color=38bdf8&text_color=e2e8f0&rank_icon=github" alt="Fahim's GitHub Stats" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=FAHiM-dev04&layout=compact&langs_count=8&hide_border=false&bg_color=0f172a&border_color=1e3a8a&title_color=38bdf8&text_color=e2e8f0" alt="Top Languages" />
+</p>
 
-<br/>
+<!-- Row 2: Contribution Streak -->
+<p>
+  <img width="75%" src="https://streak-stats.demolab.com?user=FAHiM-dev04&theme=tokyonight&background=0f172a&border=1e3a8a&ring=38bdf8&fire=38bdf8&currStreakLabel=38bdf8&sideLabels=e2e8f0&dates=94a3b8" alt="GitHub Streak" />
+</p>
 
-<img src="https://streak-stats.demolab.com?user=FAHiM-dev04&theme=tokyonight&background=0f172a&border=1e3a8a&ring=38bdf8&fire=38bdf8&currStreakLabel=38bdf8" width="75%" alt="GitHub Streak" />
+<!-- Row 3: Custom Lowlighter Metrics SVG -->
+<p>
+  <img width="75%" src="./metrics.svg" alt="Detailed GitHub Metrics" />
+</p>
+
+<!-- Row 4: Contribution Snake Animation -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/FAHiM-dev04/FAHiM-dev04/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/FAHiM-dev04/FAHiM-dev04/output/github-contribution-grid-snake.svg" />
+  <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/FAHiM-dev04/FAHiM-dev04/output/github-contribution-grid-snake-dark.svg" width="95%" />
+</picture>
 
 </div>
 
