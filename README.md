@@ -1,7 +1,7 @@
 <div align="center">
 
-<!-- Modern Soft Header -->
-<img src="https://capsule-render.vercel.app/api?type=soft&color=0:0f172a,50:1e3a8a,100:0891b2&height=160&section=header&text=Md%20Fahim%20Shahriar&fontSize=40&fontColor=f8fafc&fontAlignY=42&desc=Full-Stack%20Software%20Engineer%20%7C%20.NET%20%26%20React%20%7C%20Embedded%20Systems&descAlignY=66&descSize=14" width="100%" />
+<!-- Self-Hosted Gradient Wave Header (100% Uptime) -->
+<img src="./header.svg" width="100%" alt="Md Fahim Shahriar Header" />
 
 <br/>
 
@@ -194,5 +194,5 @@ A clean backend service designed for fast URL indexing, categorization, and pers
 
 </div>
 
-<!-- Modern Soft Footer -->
-<img src="https://capsule-render.vercel.app/api?type=soft&color=0:0f172a,50:1e3a8a,100:0891b2&height=65&section=footer" width="100%" />
+<!-- Self-Hosted Gradient Wave Footer (100% Uptime) -->
+<img src="./footer.svg" width="100%" alt="Footer Wave" />
